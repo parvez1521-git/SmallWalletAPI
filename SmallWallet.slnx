@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SmallWallet.Api/SmallWallet.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SmallWallet.Tests/SmallWallet.Tests.csproj" />
+  </Folder>
+</Solution>
